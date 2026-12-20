@@ -12,8 +12,6 @@ export const config = createConfig({
   chains: [arbitrum],
   connectors,
   transports: {
-    [arbitrum.id]: http(
-      'https://arb-mainnet.g.alchemy.com/v2/ADLPIIv6SUjhmaoJYxWLHKDUDaw8RnRj'
-    ),
+    [arbitrum.id]: http(),
   },
 });
